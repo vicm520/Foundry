@@ -1,0 +1,17 @@
+No files changed, compilation skipped
+
+Ran 11 tests for test/Bank.t.sol:BankTest
+[PASS] testBigBankMinimumDeposit() (gas: 88574)
+[PASS] testBigBankTransferOwner() (gas: 28636)
+[PASS] testDepositBalanceUpdate() (gas: 83548)
+[PASS] testDepositThroughReceive() (gas: 69867)
+[PASS] testMultipleDepositsFromSameUser() (gas: 203221)
+[PASS] testOnlyOwnerCanWithdraw() (gas: 89448)
+[PASS] testRankingWithFourUsers() (gas: 225707)
+[PASS] testRankingWithOneUser() (gas: 76165)
+[PASS] testRankingWithThreeUsers() (gas: 191707)
+[PASS] testRankingWithTwoUsers() (gas: 133536)
+[PASS] testWithdrawAmountValidation() (gas: 85993)
+Suite result: ok. 11 passed; 0 failed; 0 skipped; finished in 11.42ms (4.95ms CPU time)
+
+Ran 1 test suite in 108.32ms (11.42ms CPU time): 11 tests passed, 0 failed, 0 skipped (11 total tests)

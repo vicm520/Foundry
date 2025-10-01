@@ -1,0 +1,15 @@
+{
+  "contractName": "MyToken",
+  "contractAddress": "0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141",
+  "deployerAddress": "0x7f47Ec6a306bAC2D3EC4C3374aceA81941616B81",
+  "network": "sepolia",
+  "chainId": 11155111,
+  "blockNumber": 9316904,
+  "timestamp": "1759288452",
+  "verified": true,
+  "constructorArgs": ["MyToken", "MTK"],
+  "compiler": {
+    "version": "0.8.25",
+    "optimizer": true
+  }
+}
