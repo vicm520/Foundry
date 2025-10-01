@@ -1,0 +1,21 @@
+No files changed, compilation skipped
+
+Ran 15 tests for test/NFTMarket.t.sol:NFTMarketTest
+[PASS] testBuyNFTFailAlreadySold() (gas: 84102)
+[PASS] testBuyNFTFailInsufficientAllowance() (gas: 99642)
+[PASS] testBuyNFTFailInsufficientBalance() (gas: 97757)
+[PASS] testBuyNFTFailNotListed() (gas: 16343)
+[PASS] testBuyNFTFailSelfPurchase() (gas: 93826)
+[PASS] testBuyNFTSuccess() (gas: 84576)
+[PASS] testFuzzBuyerAddresses(address) (runs: 258, μ: 83794, ~: 83780)
+[PASS] testFuzzListingPrices(uint256) (runs: 258, μ: 95894, ~: 95912)
+[PASS] testFuzzRandomPriceAndBuyer(uint256,address) (runs: 258, μ: 86174, ~: 86189)
+[PASS] testInvariantContractNeverHoldsTokens() (gas: 375658)
+[PASS] testInvariantListingConsistency() (gas: 85321)
+[PASS] testListNFTFailAlreadyListed() (gas: 94038)
+[PASS] testListNFTFailNotOwner() (gas: 19845)
+[PASS] testListNFTFailPriceTooLow() (gas: 21604)
+[PASS] testListNFTSuccess() (gas: 95893)
+Suite result: ok. 15 passed; 0 failed; 0 skipped; finished in 49.37ms (118.48ms CPU time)
+
+Ran 1 test suite in 68.76ms (49.37ms CPU time): 15 tests passed, 0 failed, 0 skipped (15 total tests)
